@@ -1,0 +1,13 @@
+[package]
+name = "ulid-forge"
+version = "0.1.0"
+edition = "2021"
+authors = ["Timo Lange"]
+description = "ULID generator and parser for webhook payload ids"
+license = "MIT"
+
+[dependencies]
+
+[[bin]]
+name = "ulid"
+path = "src/main.rs"
